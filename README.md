@@ -8,6 +8,7 @@ This repository publishes the GitHub Pages landing page for my Backend Developme
 
 - [Theory materials](Theory/)
 - [Assignment 01: Notes App](Theory/Assignment-1-Notes-App/)
+- [Assignment 02: PostgreSQL JSONB](Theory/Assignment-2-PostgreSQL-JSONB/)
 - [Lab and backend projects](Lab/)
 - [Experiment 15: Django To-Do App](Lab/Experiment15_Django_Todo_App/)
 - [Main Backend Development repository](https://github.com/Harsh7930/BackendDevelopment/)
