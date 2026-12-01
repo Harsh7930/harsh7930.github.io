@@ -7,6 +7,8 @@ This repository publishes the GitHub Pages landing page for my Backend Developme
 ## Project links
 
 - [Theory materials](Theory/)
+- [Lecture 19: Student Management FastAPI](Theory/L19-Student-Management-FastAPI/)
+- [Lecture 39: Docker Practical](Theory/L39-Docker-Practical/)
 - [Assignment 01: Notes App](Theory/Assignment-1-Notes-App/)
 - [Assignment 02: PostgreSQL JSONB](Theory/Assignment-2-PostgreSQL-JSONB/)
 - [Lab and backend projects](Lab/)

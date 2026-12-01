@@ -1,0 +1,2 @@
+{"name":"mongoose-blog-example","private":true,"scripts":{"start":"node app.js"},"dependencies":{"mongoose":"^8.9.5"}}
+
